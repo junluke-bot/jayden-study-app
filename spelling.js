@@ -14,6 +14,20 @@
 
 window.SPELLING_SETS = [
   {
+    // From Jayden's handwritten "Spelling Rule Practice Test" (15 words +
+    // a bonus word). Pronunciation only: no `def`, so app.js just says the
+    // word twice and the prompt gives no definition.
+    id: "spelling-rule-test",
+    name: "Spelling Rule Practice Test",
+    questions: [
+      "live", "entrance", "juggle", "charge", "barbecue", "candle",
+      "emerge", "positive", "glue", "gentle", "fire", "baggage",
+      "maple", "choice", "revenue", "jewel"
+    ].map(function (w) {
+      return { prompt: "Listen to the word, then type its spelling.", word: w };
+    })
+  },
+  {
     id: "spelling-set1",
     name: "Spelling Set 1",
     questions: [

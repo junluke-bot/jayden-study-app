@@ -1,5 +1,5 @@
 // Minimal offline cache for the app shell so it works after the first load.
-var CACHE_NAME = "iowa-vocab-v18";
+var CACHE_NAME = "iowa-vocab-v21";
 var ASSETS = [
   "./",
   "./index.html",

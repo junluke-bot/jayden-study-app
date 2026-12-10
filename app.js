@@ -3326,7 +3326,9 @@
     if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return;
     stopSpellingSpeech();
     var utter = new SpeechSynthesisUtterance(
-      q.word + ". " + q.def + ". " + q.word + ", again."
+      q.def
+        ? q.word + ". " + q.def + ". " + q.word + ", again."
+        : q.word + ". " + q.word + ", again."
     );
     utter.rate = 0.85;
     window.speechSynthesis.speak(utter);
